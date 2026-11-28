@@ -1,0 +1,12 @@
+{
+  "BLITZ_MP_LOBBY": "Лобі: Бліц",
+  "CUSTOM_MP_LOBBY": "Лобі: Власний режим",
+  "DAILY_MP_LOBBY": "Лобі: Щоденний забіг",
+  "DREAD_MP_LOBBY": "Лобі: Жах",
+  "IN_BLITZ_RUN": "Бліц: {#%Character%_title} — {#%Act%_title} С%Ascension%",
+  "IN_DREAD_RUN": "Жах: {#%Character%_title} — {#%Act%_title} Ж%DreadStreak%",
+  "IN_RUN": "{#%Character%_title} — {#%Act%_title} С%Ascension%",
+  "LOADING_MP_LOBBY": "Лобі збереженої гри",
+  "MAIN_MENU": "Головне меню",
+  "STANDARD_MP_LOBBY": "Мережеве лобі"
+}

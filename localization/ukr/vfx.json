@@ -1,0 +1,11 @@
+{
+  "BLOCKED": "Заблоковано",
+  "EPOCH_GAIN": "Епоху відкрито",
+  "FAILED_JOIN_FULL": "{UserName} не зміг приєднатися. (Лобі заповнене)",
+  "FAILED_JOIN_MOD_MISMATCH": "{UserName} не зміг приєднатися. (Невідповідність модів)",
+  "FAILED_JOIN_PROGRESS": "{UserName} не зміг приєднатися. (Забіг уже триває)",
+  "FAILED_JOIN_SAVE": "{UserName} не зміг приєднатися. (Не починали разом)",
+  "FAILED_JOIN_VERSION": "{UserName} не зміг приєднатися. (Невідповідність версії гри)",
+  "POWER_WEARS_OFF": "Зникає",
+  "STUNNED": "Оглушено!"
+}

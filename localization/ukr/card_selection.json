@@ -1,0 +1,10 @@
+{
+  "TO_ABSORB": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Поглинути[/gold].",
+  "TO_DISCARD": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Скинути[/gold].",
+  "TO_ENCHANT": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [purple]Зачарувати[/purple].",
+  "TO_EXHAUST": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Спалити[/gold].",
+  "TO_REMOVE": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Видалити[/gold].",
+  "TO_TRANSFORM": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Перетворити[/gold].",
+  "TO_UPGRADE": "Виберіть {Amount:choose(1):карту|[blue]{}[/blue] {Amount:plural(uk):карту|карти|карт}}, щоб [gold]Покращити[/gold].",
+  "VIEW_UPGRADES": "Покращення"
+}

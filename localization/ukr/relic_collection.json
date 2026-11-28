@@ -1,0 +1,11 @@
+{
+  "ANCIENT": "[gold][font_size=28][b]Древні:[/b][/font_size][/gold] Реліквії, даровані Древніми.",
+  "ANCIENT_SUBCATEGORY": "[blue][font_size=28][b]{Ancient}:[/b][/font_size][/blue]",
+  "COMMON": "[gold][font_size=28][b]Звичайні:[/b][/font_size][/gold] Слабкі реліквії, які часто трапляються.",
+  "EVENT": "[gold][font_size=28][b]Подійні:[/b][/font_size][/gold] Реліквії, які можна отримати лише в подіях.",
+  "RARE": "[gold][font_size=28][b]Рідкісні:[/b][/font_size][/gold] Унікальні та могутні реліквії, що трапляються вкрай рідко.",
+  "SHOP": "[gold][font_size=28][b]З крамниці:[/b][/font_size][/gold] Реліквії, які можна придбати лише у Торговця.",
+  "STARTER": "[gold][font_size=28][b]Стартові:[/b][/font_size][/gold] Реліквії, з якими персонажі починають забіг.",
+  "UNCOMMON": "[gold][font_size=28][b]Незвичайні:[/b][/font_size][/gold] Сильніші реліквії, що трапляються рідше за звичайні.",
+  "UNKNOWN_ANCIENT": "???"
+}

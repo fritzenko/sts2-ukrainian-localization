@@ -1,0 +1,23 @@
+{
+  "EXTENSION.card.humanizedCardTypes.attack": "Атака",
+  "EXTENSION.card.humanizedCardTypes.curse": "Прокляття",
+  "EXTENSION.card.humanizedCardTypes.power": "Талант",
+  "EXTENSION.card.humanizedCardTypes.quest": "Завдання",
+  "EXTENSION.card.humanizedCardTypes.skill": "Навичка",
+  "EXTENSION.card.humanizedCardTypes.status": "Статус",
+  "EXTENSION.config.activate": "Будь ласка, активуйте розширення за допомогою кнопки «Activate» у правому нижньому куті цього екрана.",
+  "EXTENSION.config.categoryWarning": "Переконайтеся, що на Twitch обрано категорію Slay the Spire 2, інакше розширення не відображатиметься глядачам!",
+  "EXTENSION.config.inGameConnect": "Перейдіть до меню налаштувань у грі, щоб підключити та налаштувати інтеграцію.",
+  "EXTENSION.config.title": "Компаньйон Slay the Spire 2",
+  "EXTENSION.piles.clickHint.deck": "Натисніть, щоб переглянути колоду",
+  "EXTENSION.piles.clickHint.discardPile": "Натисніть, щоб переглянути стос скиду",
+  "EXTENSION.piles.clickHint.drawPile": "Натисніть, щоб переглянути стос добору",
+  "EXTENSION.poll.voteReceived": "Голос зараховано!",
+  "EXTENSION.tutorial.back": "Назад",
+  "EXTENSION.tutorial.finish": "Зрозуміло!",
+  "EXTENSION.tutorial.hoverIndicator": "Наведіть курсор на трансляцію, щоб оглянути карти, реліквії та зілля {{streamerName}}, коли бачите цей індикатор:",
+  "EXTENSION.tutorial.next": "Далі",
+  "EXTENSION.tutorial.title": "Slay the Spire 2",
+  "EXTENSION.tutorial.twitchIntegration": "Інтеграція з Twitch",
+  "EXTENSION.tutorial.voting": "Ви також зможете голосувати, які карти {{streamerName}} варто взяти як нагороду та куди рухатися далі на карті."
+}

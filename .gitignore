@@ -1,0 +1,19 @@
+# Build outputs
+src/bin/
+src/obj/
+tools/Validator/bin/
+tools/Validator/obj/
+__pycache__/
+*.pyc
+
+# Game reference files (regenerated locally via: python check_game_update.py --update-ref)
+reference/
+
+# Workshop binaries, logs, and staged build artifacts
+workshop/uploader/
+workshop/UkrainianLocalization/content/
+*.log
+*.dll
+*.pdb
+*.pck
+*.exe

@@ -1,0 +1,21 @@
+{
+  "DARK_ORB.description": "Сфера: при [gold]Розряджанні[/gold] завдає шкоди ворогу з найменшим ОЗ. Шкода зростає щоходу.",
+  "DARK_ORB.smartDescription": "[gold]Пасивно:[/gold] Наприкінці ходу збільшує шкоду цієї Сфери на [blue]{Passive}[/blue].\n[gold]Розряджання:[/gold] Завдайте [blue]{Evoke}[/blue] шкоди ворогу з найменшим ОЗ.",
+  "DARK_ORB.title": "Темрява",
+  "EMPTY_SLOT.description": "У ці комірки можна заряджати Сфери.",
+  "EMPTY_SLOT.title": "Комірка Сфери",
+  "FROST_ORB.description": "Сфера: дає [gold]Блок[/gold].",
+  "FROST_ORB.smartDescription": "[gold]Пасивно:[/gold] Наприкінці ходу отримайте [blue]{Passive}[/blue] [gold]Блоку[/gold].\n[gold]Розряджання:[/gold] Отримайте [blue]{Evoke}[/blue] [gold]Блоку[/gold].",
+  "FROST_ORB.title": "Мороз",
+  "GLASS_ORB.description": "Сфера: завдає шкоди ВСІМ ворогам. Шкода зменшується щоходу.",
+  "GLASS_ORB.smartDescription": "[gold]Пасивно:[/gold] Наприкінці ходу завдайте [blue]{Passive}[/blue] шкоди ВСІМ ворогам і зменште значення цієї Сфери на [blue]1[/blue].\n[gold]Розряджання:[/gold] Завдайте [blue]{Evoke}[/blue] шкоди ВСІМ ворогам.",
+  "GLASS_ORB.title": "Скло",
+  "LIGHTNING_ORB.description": "Сфера: завдає шкоди випадковим ворогам.",
+  "LIGHTNING_ORB.smartDescription": "[gold]Пасивно:[/gold] Наприкінці ходу завдайте [blue]{Passive}[/blue] шкоди випадковому ворогу.\n[gold]Розряджання:[/gold] Завдайте [blue]{Evoke}[/blue] шкоди випадковому ворогу.",
+  "LIGHTNING_ORB.title": "Блискавка",
+  "MOCK_COMBAT_CLEANUP_ORB.description": "",
+  "MOCK_COMBAT_CLEANUP_ORB.title": "Mock Combat Cleanup",
+  "PLASMA_ORB.description": "Сфера: дає Енергію.",
+  "PLASMA_ORB.smartDescription": "[gold]Пасивно:[/gold] На початку ходу\nотримайте {energyPrefix:energyIcons(1)}.\n[gold]Розряджання:[/gold] Отримайте {energyPrefix:energyIcons(2)}.\n[gold]Фокус[/gold] не впливає на Плазму.",
+  "PLASMA_ORB.title": "Плазма"
+}

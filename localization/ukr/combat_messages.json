@@ -1,0 +1,11 @@
+{
+  "BLOCKED_BY_HOOK": "Мене блокує\n[red]{BlockingHook}[/red].",
+  "HAND_FULL": "У мене забагато карт...",
+  "NOT_ENOUGH_ENERGY": "Мені бракує\n[red]Енергії[/red].",
+  "NOT_ENOUGH_STARS": "Мені бракує\n[red]Зірок[/red].",
+  "NO_DRAW": "Немає карт,\nщоб добрати.",
+  "NO_LIVING_ALLIES": "У мене немає\nсоюзників.",
+  "OPEN_EMPTY_DISCARD": "Мій Стос скиду [red]порожній[/red].",
+  "OPEN_EMPTY_DRAW": "Мій Стос добору [red]порожній[/red].",
+  "UNPLAYABLE": "Я не можу розіграти\nцю карту."
+}

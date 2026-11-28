@@ -1,0 +1,17 @@
+{
+  "ETERNAL.description": "Неможливо видалити або перетворити з вашої [gold]Колоди[/gold].",
+  "ETERNAL.title": "Вічна",
+  "ETHEREAL.description": "Якщо ця карта залишається в [gold]Руці[/gold] наприкінці ходу, вона [gold]Спалюється[/gold].",
+  "ETHEREAL.title": "Ефірність",
+  "EXHAUST.description": "Вилучається до кінця бою.",
+  "EXHAUST.title": "Спалення",
+  "INNATE.description": "Кожен бій починається з цією картою у вашій [gold]Руці[/gold].",
+  "INNATE.title": "Вроджена",
+  "PERIOD": ".",
+  "RETAIN.description": "Збережені карти не скидаються наприкінці ходу.",
+  "RETAIN.title": "Збереження",
+  "SLY.description": "Якщо цю карту скинуто з [gold]Руки[/gold] до кінця вашого ходу, розіграйте її безкоштовно.",
+  "SLY.title": "Хитрість",
+  "UNPLAYABLE.description": "Неігрові карти неможливо розіграти.",
+  "UNPLAYABLE.title": "Неігрова"
+}
