@@ -1,4 +1,4 @@
-{
+﻿{
   "ABRASIVE.description": "Отримайте {DexterityPower:diff()} [gold]Спритності[/gold].\nОтримайте {ThornsPower:diff()} [gold]Шипів[/gold].",
   "ABRASIVE.title": "Абразив",
   "ABUNDANCE.description": "Виберіть 1 з 3 [gold]Покращених[/gold] [gold]Талантів[/gold], щоб додати у вашу [gold]Руку[/gold]. Цього ходу його можна розіграти безкоштовно.",
@@ -1380,7 +1380,7 @@
   "THUNDER.description": "Щоразу, коли ви [gold]Розряджаєте Блискавку[/gold], завдайте {ThunderPower:diff()} шкоди кожному ураженому ворогу.",
   "THUNDER.title": "Грім",
   "THUNDERCLAP.description": "Завдайте {Damage:diff()} шкоди та накладіть {VulnerablePower:diff()} [gold]Вразливості[/gold] на ВСІХ ворогів.",
-  "THUNDERCLAP.title": "Удар грому",
+  "THUNDERCLAP.title": "Розкат грому",
   "TIMBER.description": "Завдайте {Damage:diff()} шкоди.\nЯкщо це вбиває ворога, завдайте {OnKillDamage:diff()} шкоди ВСІМ ворогам.",
   "TIMBER.title": "Лісоповал",
   "TIMES_UP.description": "Завдайте шкоди, рівної [gold]Приреченості[/gold] ворога.{IsTargeting:\n(Завдає {CalculatedDamage:diff()} шкоди)|}",
